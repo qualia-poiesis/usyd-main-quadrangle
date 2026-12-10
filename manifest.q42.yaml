@@ -1,0 +1,28 @@
+schema: "yaml-ld-q42/v2"
+"@id": "https://qualia.poiesis.org/entities/usyd-main-quadrangle"
+"@type": "HypermediaAssetManifest"
+name: "usyd-main-quadrangle"
+slug: "usyd-main-quadrangle"
+title: "University of Sydney main quadrangle (OSM Surveyed)"
+domain: "made_world"
+fiction: false
+export_ai_tools: true
+dcterms:title: "University of Sydney main quadrangle (OSM Surveyed)"
+dcterms:creator: "Timothy Charles Holborn"
+dcterms:license: "CC-BY-NC-ND-4.0"
+human_rights_governance:
+  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  moral_rights_protected: true
+computational_strata:
+  L0: "continuum_contact_ground_or_plinth_m64"
+  L1: "skl2_articulated_joint_tree"
+  L2: "soft_tissue_or_mechanism_mrp1"
+  L3: "material_chemistry_bsdf"
+  L4: "cellular_or_service_hygiene_layer"
+  L5: "ecological_or_civic_socket_graph"
+  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+artifacts:
+  hmc: "dist/usyd-main-quadrangle.hmc"
+  primary_10d: "dist/usyd-main-quadrangle-pbr.10d"
+  gtop_q42: "dist/usyd-main-quadrangle-gtop.q42"
+  lore_q42: "dist/artefact.q42"
