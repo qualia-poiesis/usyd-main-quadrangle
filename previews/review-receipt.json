@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 290688,
-    "path": "\\\\?\\C:\\github\\poiesis\\usyd-main-quadrangle\\dist\\usyd-main-quadrangle.10d",
+    "path": "\\/?/<workspace>/poiesis/usyd-main-quadrangle/dist/usyd-main-quadrangle.10d",
     "sha256": "7d59c9f968a065a4508de92d8f99a130505ff0fd3ece93ecbc96b40e8db3b207"
   },
   "textures": {
