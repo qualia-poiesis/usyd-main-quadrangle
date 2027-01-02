@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 931904,
-    "path": "\\\\?\\C:\\github\\poiesis\\usyd-main-quadrangle\\dist\\usyd-main-quadrangle.10d",
+    "path": "usyd-main-quadrangle/dist/usyd-main-quadrangle.10d",
     "sha256": "2a1e6df74c5cb7ca0a3c0d21179554e0d04bbcee222f467f5da6e158563ce913"
   },
   "textures": {
     "asset_key": "outputs/usyd-main-quadrangle.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\usyd-main-quadrangle\\dist\\usyd-main-quadrangle.hmc",
+    "hmc_path": "usyd-main-quadrangle/dist/usyd-main-quadrangle.hmc",
     "hmc_sha256": "65869c9f41981ff99b250ac53a8ccbbae7a07d3ebcf41f6d2e09514e2a7b2e1f",
     "requested": 0,
     "resident": 0
